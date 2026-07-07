@@ -14,6 +14,17 @@ classical machine-learning pipeline.
 > otherwise unchanged.
 
 ---
+## 👥 Project Development & Our Roles
+
+This project was a fully collaborative, 50/50 joint effort between **myself** and my colleague **Ahmed**. We worked side-by-side across every single phase of development—from brainstorming and mathematical modeling to full-stack implementation.
+
+Together, we shared responsibilities equally across all key domains:
+* **Mathematical Foundations & ML Pipeline:** We co-architected the complete pipeline flowchart, implementing the MediaPipe preprocessing, the multi-point **Affine Alignment**, and the classic ($PCA \rightarrow LDA \rightarrow SVM$) dimensionality reduction stack.
+* **Analysis & Optimization:** We ran joint exploratory data analysis (`eda.py`) and executed iterative grid searches (`hypertune.py`) to systematically optimize the SVM hyperparameters, achieving our final test accuracy of **98.78%**.
+* **Full-Stack & UI Engineering:** We built the Flask backend (`app.py`) together, structured the local SQLite database layout, and developed the 4-tab interactive frontend dashboard (`index.html`) using HTML5 Canvas and JavaScript for live WebRTC streaming.
+* **Documentation & Review:** We co-authored the system reports, generated the aggregate evaluation charts, and conducted thorough code-review sessions to ensure deployment stability.
+
+---
 
 ## 📦 What's In This Project
 
